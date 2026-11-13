@@ -3,7 +3,8 @@
 Version 2 of my digital design portfolio
 
 
-## PROJECTS TO SHWOCASE
+## PROJECTS TO SHOWCASE
+show the categories for each proj. eg. ui/ux, larch, etc...
 
 #### MUSIC
 
@@ -11,6 +12,6 @@ Version 2 of my digital design portfolio
 MUSC 419 P1
 AMNE 377 SP
 
-#### ARCH
+#### ARCHI
 
 #### OTHER
