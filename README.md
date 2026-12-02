@@ -17,7 +17,10 @@ make an ik rigging project - like f15 nozzle or such
 
 #### ARCHI
 
-#### OTHER
+#### UXUI
+add chahtime project
+add eml projects - can add images for the assets sheets and mood boards,
+need to specify not my project but UBC taht i worked on
 
 
 references
